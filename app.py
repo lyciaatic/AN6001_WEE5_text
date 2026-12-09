@@ -11,4 +11,4 @@ def predict (headline):
   return pred
  
 iface = gr.Interface(fn=predict, inputs="text", outputs="text")
-iface.launch(share=True)
+iface.launch(sever_name="0.0.0.0")
